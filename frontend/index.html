@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO Приложение</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>TODO Приложение</h1>
+        
+        <div class="add-task">
+            <input type="text" id="taskInput" placeholder="Введите задачу..." maxlength="250">
+            <button id="addButton">Добавить</button>
+        </div>
+
+        <div class="task-controls">
+            <label class="select-all">
+                <input type="checkbox" id="selectAllCheckbox">
+                Выбрать все
+            </label>
+            <button id="deleteCompletedButton">Удалить выполненные</button>
+        </div>
+
+        <div class="tabs">
+            <button class="tab active" data-filter="all">Все <span id="allCount">0</span></button>
+            <button class="tab" data-filter="active">Активные <span id="activeCount">0</span></button>
+            <button class="tab" data-filter="completed">Завершенные <span id="completedCount">0</span></button>
+        </div>
+
+        <div class="tasks-list" id="tasksList"></div>
+        
+        <div class="pagination">
+            <button id="prevPage" disabled>← Предыдущая</button>
+            <span id="pageInfo">Страница 1</span>
+            <button id="nextPage">Следующая →</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
